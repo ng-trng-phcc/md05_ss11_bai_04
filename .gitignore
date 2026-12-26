@@ -11,3 +11,4 @@ __pycache__/
 .env
 .DS_Store
 docs/evidence/screenshot-raw/
+!docs/evidence/nginx-upload-error.log

@@ -1,0 +1,2 @@
+rikkei-ss11-bai04-nginx  | 2026/12/26 13:46:51 [error] 789#789: *757 client intended to send too large body: 11534560 bytes, client: 172.23.0.1, server: _, request: "POST /api/avatar HTTP/1.1", host: "127.0.0.1:18084"
+rikkei-ss11-bai04-nginx  | 2026/12/26 13:58:05 [error] 903#903: *780 client intended to send too large body: 3145950 bytes, client: 172.23.0.1, server: _, request: "POST /api/avatar HTTP/1.1", host: "127.0.0.1:18084"
