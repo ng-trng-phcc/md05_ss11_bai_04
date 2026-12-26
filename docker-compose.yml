@@ -1,0 +1,26 @@
+services:
+  nginx:
+    image: nginx:1.30.9-alpine
+    container_name: rikkei-ss11-bai04-nginx
+    volumes:
+      - ./nginx:/etc/nginx/conf.d:ro
+    ports:
+      - "127.0.0.1:${PROXY_HOST_PORT:-18084}:80"
+
+  frontend:
+    build:
+      context: ./frontend
+    image: rikkei-ss11-bai04-frontend:latest
+    container_name: rikkei-ss11-bai04-frontend
+    network_mode: "service:nginx"
+    depends_on:
+      - nginx
+
+  backend:
+    build:
+      context: ./backend
+    image: rikkei-ss11-bai04-backend:latest
+    container_name: rikkei-ss11-bai04-backend
+    network_mode: "service:nginx"
+    depends_on:
+      - nginx

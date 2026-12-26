@@ -1,0 +1,7 @@
+HTTP 200
+{
+  "status": "uploaded",
+  "filename": "failing-avatar.bin",
+  "size": 3145728,
+  "sha256": "f6dd7fec8584ad00219a447071c1fa368a1caee4d9c146083d233713ddccd2c0"
+}

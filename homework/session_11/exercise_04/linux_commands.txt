@@ -1,0 +1,90 @@
+# Linux command chronology — Rikkei DevOps Module 05 / Session 11 / Exercise 04
+# Workstation: openSUSE Tumbleweed + Hyprland; user-scoped rootless Docker API.
+# Native Ubuntu systemctl lines are marked REFERENCE ONLY, not executed here.
+
+# 1) Preflight and source provenance
+cat /etc/os-release
+git --version
+gh --version
+gh auth status
+gh api user --jq .login
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker version
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker info
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker compose version
+curl --version
+python3 --version
+gzip --version
+free -h
+df -h /home/white_ember
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker ps
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker stats --no-stream
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker network ls
+ss -ltnp
+git -C /home/white_ember/DevOps-Lab/md05_ss11_bai_01 status --short --branch
+git -C /home/white_ember/DevOps-Lab/md05_ss11_bai_01 rev-parse HEAD
+git -C /home/white_ember/DevOps-Lab/md05_ss11_bai_02 status --short --branch
+git -C /home/white_ember/DevOps-Lab/md05_ss11_bai_02 rev-parse HEAD
+git -C /home/white_ember/DevOps-Lab/md05_ss11_bai_03 status --short --branch
+git -C /home/white_ember/DevOps-Lab/md05_ss11_bai_03 rev-parse HEAD
+
+# 2) Workspace and isolated stack validation/startup
+mkdir -p /home/white_ember/DevOps-Lab/md05_ss11_bai_04
+cd /home/white_ember/DevOps-Lab/md05_ss11_bai_04
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker compose -p rikkei-ss11-bai04 config -q
+python3 scripts/generate-upload-fixtures.py
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker compose -p rikkei-ss11-bai04 up -d --build
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker compose -p rikkei-ss11-bai04 ps
+curl --noproxy '*' -i http://127.0.0.1:18084/
+curl --noproxy '*' -i http://127.0.0.1:18084/api/health
+
+# 3) Baseline setup and actual HTTP 413 reproduction
+cp docs/legacy/default.conf nginx/default.conf
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker compose -p rikkei-ss11-bai04 exec -T nginx nginx -t
+curl --noproxy '*' -i -F 'file=@.fixtures/small-avatar.bin' http://127.0.0.1:18084/api/avatar
+curl --noproxy '*' -i -F 'file=@.fixtures/failing-avatar.bin' http://127.0.0.1:18084/api/avatar
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker compose -p rikkei-ss11-bai04 logs --no-color --tail=160 nginx
+DOCKER_HOST=unix:///run/user/1000/docker.sock docker cp .fixtures/failing-avatar.bin rikkei-ss11-bai04-nginx:/tmp/failing-avatar.bin
+DOCKER_HOST=unix:///run/user/1000/docker.sock docker compose -p rikkei-ss11-bai04 exec -T nginx sh -lc 'apk add --no-cache curl >/dev/null 2>&1 || true; curl -sS -i -F "file=@/tmp/failing-avatar.bin" http://127.0.0.1:8080/api/avatar'
+
+# 4) Baseline response headers and byte measurements (gzip intentionally off)
+curl --noproxy '*' -sS -H 'Accept-Encoding: gzip' -D .tmp/baseline-html.headers -o .tmp/baseline-html.body http://127.0.0.1:18084/
+curl --noproxy '*' -sS -H 'Accept-Encoding: gzip' -D .tmp/baseline-css.headers -o .tmp/baseline-css.body http://127.0.0.1:18084/assets/index-CuWvTHMi.css
+curl --noproxy '*' -sS -H 'Accept-Encoding: gzip' -D .tmp/baseline-javascript.headers -o .tmp/baseline-javascript.body http://127.0.0.1:18084/assets/index-CRMq_vF5.js
+curl --noproxy '*' -sS -H 'Accept-Encoding: gzip' -D .tmp/baseline-json.headers -o .tmp/baseline-json.body http://127.0.0.1:18084/api/products
+wc -c .tmp/baseline-*.body
+
+# 5) Full reproducible end-to-end verification; includes baseline/optimized tests,
+# invalid candidate nginx -t, direct backend, upload integrity, reload, Gzip.
+./scripts/verify-nginx-optimization.sh
+
+# 6) Actual final live config validation and smoke checks
+DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker compose -p rikkei-ss11-bai04 exec -T nginx nginx -t
+curl --noproxy '*' -sS -H 'Accept-Encoding: gzip' -D - -o /dev/null http://127.0.0.1:18084/
+curl --noproxy '*' -sS -H 'Accept-Encoding: gzip' -D - -o /dev/null http://127.0.0.1:18084/api/products
+curl --noproxy '*' -sS -H 'Accept-Encoding: identity' -D - -o /dev/null http://127.0.0.1:18084/
+
+# 7) Authentic screenshots via grim/xterm; OCR assertions and SHA-256 verification
+# Executed in the dedicated Hyprland workspace by the capture runner.
+./scripts/capture-screenshots.sh
+sha256sum -c homework/session_11/exercise_04/screenshots.sha256
+
+# 8) Repository audit and exact local Git identity
+python3 -m py_compile scripts/*.py
+bash -n scripts/*.sh
+git diff --check
+git config user.name
+git config user.email
+git status --short
+
+# 9) GitHub publication (authorized account; final push and release commands follow)
+gh auth status
+gh api user --jq .login
+gh repo view ng-trng-phcc/md05_ss11_bai_04 --json name,visibility,url
+
+# Native Ubuntu VPS reference only — NOT executed on this openSUSE Docker lab:
+# sudo nginx -t && sudo systemctl reload nginx
+# `systemctl daemon-reload` is distinct and only reloads unit definitions.
+
+# 10) Assignment-only cleanup, run after publication verification:
+# DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock docker compose -p rikkei-ss11-bai04 down --remove-orphans
+# No global Docker prune or shared-network removal was used.

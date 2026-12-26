@@ -1,0 +1,809 @@
+{
+  "total_requests": 99,
+  "successful_requests": 99,
+  "failed_requests": 0,
+  "connection_errors": 0,
+  "min_ms": 1.558,
+  "median_ms": 1.86,
+  "max_ms": 62.462,
+  "requests": [
+    {
+      "request_started_at": "2026-12-26T13:58:08.994611+00:00",
+      "request_completed_at": "2026-12-26T13:58:09.057076+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 62.462
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:09.257166+00:00",
+      "request_completed_at": "2026-12-26T13:58:09.258922+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.753
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:09.459179+00:00",
+      "request_completed_at": "2026-12-26T13:58:09.460956+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.775
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:09.661099+00:00",
+      "request_completed_at": "2026-12-26T13:58:09.663027+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.925
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:09.863108+00:00",
+      "request_completed_at": "2026-12-26T13:58:09.864941+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.83
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:10.065121+00:00",
+      "request_completed_at": "2026-12-26T13:58:10.066965+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.842
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:10.267040+00:00",
+      "request_completed_at": "2026-12-26T13:58:10.268984+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.941
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:10.469237+00:00",
+      "request_completed_at": "2026-12-26T13:58:10.471113+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.874
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:10.671365+00:00",
+      "request_completed_at": "2026-12-26T13:58:10.672992+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.625
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:10.873249+00:00",
+      "request_completed_at": "2026-12-26T13:58:10.874981+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.728
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:11.075232+00:00",
+      "request_completed_at": "2026-12-26T13:58:11.077048+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.815
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:11.277300+00:00",
+      "request_completed_at": "2026-12-26T13:58:11.279182+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.879
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:11.479291+00:00",
+      "request_completed_at": "2026-12-26T13:58:11.481292+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.997
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:11.681425+00:00",
+      "request_completed_at": "2026-12-26T13:58:11.683200+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.772
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:11.883457+00:00",
+      "request_completed_at": "2026-12-26T13:58:11.885048+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.589
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:12.085151+00:00",
+      "request_completed_at": "2026-12-26T13:58:12.087074+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.921
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:12.287156+00:00",
+      "request_completed_at": "2026-12-26T13:58:12.288965+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.807
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:12.489045+00:00",
+      "request_completed_at": "2026-12-26T13:58:12.490871+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.822
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:12.690989+00:00",
+      "request_completed_at": "2026-12-26T13:58:12.692668+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.677
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:12.892757+00:00",
+      "request_completed_at": "2026-12-26T13:58:12.894515+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.736
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:13.094592+00:00",
+      "request_completed_at": "2026-12-26T13:58:13.097264+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.666
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:13.297375+00:00",
+      "request_completed_at": "2026-12-26T13:58:13.299268+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.889
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:13.499360+00:00",
+      "request_completed_at": "2026-12-26T13:58:13.502276+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.911
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:13.702393+00:00",
+      "request_completed_at": "2026-12-26T13:58:13.704278+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.882
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:13.904572+00:00",
+      "request_completed_at": "2026-12-26T13:58:13.906420+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.845
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:14.106666+00:00",
+      "request_completed_at": "2026-12-26T13:58:14.108406+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.737
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:14.308663+00:00",
+      "request_completed_at": "2026-12-26T13:58:14.310338+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.673
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:14.510453+00:00",
+      "request_completed_at": "2026-12-26T13:58:14.512337+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.882
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:14.712502+00:00",
+      "request_completed_at": "2026-12-26T13:58:14.714689+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.184
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:14.914801+00:00",
+      "request_completed_at": "2026-12-26T13:58:14.917274+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.436
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:15.117567+00:00",
+      "request_completed_at": "2026-12-26T13:58:15.119268+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.698
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:15.319552+00:00",
+      "request_completed_at": "2026-12-26T13:58:15.321218+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.662
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:15.521528+00:00",
+      "request_completed_at": "2026-12-26T13:58:15.523343+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.813
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:15.723597+00:00",
+      "request_completed_at": "2026-12-26T13:58:15.725329+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.73
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:15.925586+00:00",
+      "request_completed_at": "2026-12-26T13:58:15.927332+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.745
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:16.127587+00:00",
+      "request_completed_at": "2026-12-26T13:58:16.129452+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.853
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:16.329554+00:00",
+      "request_completed_at": "2026-12-26T13:58:16.331462+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.904
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:16.531542+00:00",
+      "request_completed_at": "2026-12-26T13:58:16.533904+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.355
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:16.734032+00:00",
+      "request_completed_at": "2026-12-26T13:58:16.735825+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.79
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:16.936081+00:00",
+      "request_completed_at": "2026-12-26T13:58:16.937843+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.76
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:17.137939+00:00",
+      "request_completed_at": "2026-12-26T13:58:17.139745+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.804
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:17.340009+00:00",
+      "request_completed_at": "2026-12-26T13:58:17.341772+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.761
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:17.542025+00:00",
+      "request_completed_at": "2026-12-26T13:58:17.544011+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.983
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:17.744278+00:00",
+      "request_completed_at": "2026-12-26T13:58:17.746182+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.901
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:17.946274+00:00",
+      "request_completed_at": "2026-12-26T13:58:17.948264+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.985
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:18.148536+00:00",
+      "request_completed_at": "2026-12-26T13:58:18.150644+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.101
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:18.350740+00:00",
+      "request_completed_at": "2026-12-26T13:58:18.352631+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.888
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:18.552708+00:00",
+      "request_completed_at": "2026-12-26T13:58:18.554450+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.733
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:18.754669+00:00",
+      "request_completed_at": "2026-12-26T13:58:18.756451+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.773
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:18.956528+00:00",
+      "request_completed_at": "2026-12-26T13:58:18.958235+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.703
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:19.158509+00:00",
+      "request_completed_at": "2026-12-26T13:58:19.160371+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.86
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:19.360644+00:00",
+      "request_completed_at": "2026-12-26T13:58:19.362548+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.901
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:19.562660+00:00",
+      "request_completed_at": "2026-12-26T13:58:19.564551+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.886
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:19.764637+00:00",
+      "request_completed_at": "2026-12-26T13:58:19.766340+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.7
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:19.966424+00:00",
+      "request_completed_at": "2026-12-26T13:58:19.968737+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.304
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:20.168861+00:00",
+      "request_completed_at": "2026-12-26T13:58:20.170701+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.837
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:20.370810+00:00",
+      "request_completed_at": "2026-12-26T13:58:20.372496+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.681
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:20.572587+00:00",
+      "request_completed_at": "2026-12-26T13:58:20.574432+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.84
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:20.774529+00:00",
+      "request_completed_at": "2026-12-26T13:58:20.776649+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.115
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:20.976749+00:00",
+      "request_completed_at": "2026-12-26T13:58:20.981108+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 4.352
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:21.181213+00:00",
+      "request_completed_at": "2026-12-26T13:58:21.183412+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.195
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:21.383488+00:00",
+      "request_completed_at": "2026-12-26T13:58:21.385712+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.213
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:21.585821+00:00",
+      "request_completed_at": "2026-12-26T13:58:21.588051+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.221
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:21.788153+00:00",
+      "request_completed_at": "2026-12-26T13:58:21.789933+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.777
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:21.990047+00:00",
+      "request_completed_at": "2026-12-26T13:58:21.991826+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.776
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:22.191942+00:00",
+      "request_completed_at": "2026-12-26T13:58:22.194039+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.093
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:22.394166+00:00",
+      "request_completed_at": "2026-12-26T13:58:22.396274+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.1
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:22.596376+00:00",
+      "request_completed_at": "2026-12-26T13:58:22.598923+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.542
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:22.799046+00:00",
+      "request_completed_at": "2026-12-26T13:58:22.801238+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.187
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:23.001332+00:00",
+      "request_completed_at": "2026-12-26T13:58:23.003570+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.234
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:23.203665+00:00",
+      "request_completed_at": "2026-12-26T13:58:23.205632+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.964
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:23.405748+00:00",
+      "request_completed_at": "2026-12-26T13:58:23.407894+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.141
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:23.608019+00:00",
+      "request_completed_at": "2026-12-26T13:58:23.609974+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.952
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:23.810091+00:00",
+      "request_completed_at": "2026-12-26T13:58:23.811935+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.84
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:24.012051+00:00",
+      "request_completed_at": "2026-12-26T13:58:24.014068+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.013
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:24.214157+00:00",
+      "request_completed_at": "2026-12-26T13:58:24.216182+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.018
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:24.416456+00:00",
+      "request_completed_at": "2026-12-26T13:58:24.418183+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.725
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:24.618266+00:00",
+      "request_completed_at": "2026-12-26T13:58:24.620112+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.842
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:24.820298+00:00",
+      "request_completed_at": "2026-12-26T13:58:24.822184+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.882
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:25.022311+00:00",
+      "request_completed_at": "2026-12-26T13:58:25.024710+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.394
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:25.224825+00:00",
+      "request_completed_at": "2026-12-26T13:58:25.226511+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.67
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:25.426585+00:00",
+      "request_completed_at": "2026-12-26T13:58:25.428256+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.669
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:25.628343+00:00",
+      "request_completed_at": "2026-12-26T13:58:25.629903+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.558
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:25.830012+00:00",
+      "request_completed_at": "2026-12-26T13:58:25.831724+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.709
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:26.031807+00:00",
+      "request_completed_at": "2026-12-26T13:58:26.033647+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.837
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:26.233766+00:00",
+      "request_completed_at": "2026-12-26T13:58:26.235559+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.79
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:26.435643+00:00",
+      "request_completed_at": "2026-12-26T13:58:26.437479+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.832
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:26.637522+00:00",
+      "request_completed_at": "2026-12-26T13:58:26.639354+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.829
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:26.839482+00:00",
+      "request_completed_at": "2026-12-26T13:58:26.841367+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.873
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:27.041489+00:00",
+      "request_completed_at": "2026-12-26T13:58:27.043177+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.684
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:27.243258+00:00",
+      "request_completed_at": "2026-12-26T13:58:27.245093+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.831
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:27.445216+00:00",
+      "request_completed_at": "2026-12-26T13:58:27.447352+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.118
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:27.647505+00:00",
+      "request_completed_at": "2026-12-26T13:58:27.649440+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.93
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:27.849589+00:00",
+      "request_completed_at": "2026-12-26T13:58:27.851364+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.771
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:28.051505+00:00",
+      "request_completed_at": "2026-12-26T13:58:28.053721+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.211
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:28.253811+00:00",
+      "request_completed_at": "2026-12-26T13:58:28.255757+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 1.941
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:28.455894+00:00",
+      "request_completed_at": "2026-12-26T13:58:28.458148+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.249
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:28.658260+00:00",
+      "request_completed_at": "2026-12-26T13:58:28.660737+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.472
+    },
+    {
+      "request_started_at": "2026-12-26T13:58:28.860835+00:00",
+      "request_completed_at": "2026-12-26T13:58:28.863274+00:00",
+      "status": 200,
+      "body_ok": true,
+      "error": null,
+      "elapsed_ms": 2.433
+    }
+  ],
+  "reload_timestamp_utc": "2026-12-26T13:58:12.126408+00:00",
+  "continuity_process_exit_code": 0,
+  "requests_completed_before_reload": 16,
+  "requests_completed_during_and_after_reload": 83,
+  "failed_before_reload": 0,
+  "failed_during_and_after_reload": 0
+}

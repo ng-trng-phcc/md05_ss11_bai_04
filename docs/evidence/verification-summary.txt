@@ -1,0 +1,16 @@
+Small baseline upload: expected=HTTP 200; actual=200; status=PASS
+3 MiB baseline upload: expected=HTTP 413; actual=413; status=PASS
+Direct backend 3 MiB upload: expected=HTTP 200; actual=200; status=PASS
+Baseline Gzip: expected=disabled; actual=no Content-Encoding: gzip; status=PASS
+Invalid candidate config: expected=validation fails; actual=exit 1; status=PASS
+Graceful reload: expected=successful; actual=2026-12-26T13:58:12.126408+00:00; status=PASS
+Nginx container and master identity: expected=unchanged; actual=48807a2b4722be349ff0f84ac60ed44aa8d00e887fb5ee5c4b4221f40d230497 / PID 1 -> 48807a2b4722be349ff0f84ac60ed44aa8d00e887fb5ee5c4b4221f40d230497 / PID 1; status=PASS
+Worker replacement: expected=observed; actual=True; status=PASS
+Continuous request failures: expected=0; actual=0 (before=0, during/after=0); status=PASS
+In-flight request: expected=HTTP 200 + completion marker; actual=200; status=PASS
+3 MiB optimized upload and integrity: expected=HTTP 200 + matching SHA-256; actual=200; status=PASS
+Near-limit multipart upload: expected=HTTP 200; actual=200; status=PASS
+Oversized request: expected=HTTP 413; actual=413; status=PASS
+Gzip and identity content integrity: expected=preserved; actual=True; status=PASS
+
+Overall mandatory runtime result: PASS

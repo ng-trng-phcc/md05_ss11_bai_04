@@ -1,0 +1,14 @@
+{
+  "reload_timestamp_utc": "2026-12-26T13:58:12.126408+00:00",
+  "http_status": 200,
+  "body_sha256": "b896b8fdf71a4d1e6ddad1623e5620d7dc4d96ba30954c60b18941de4af70e29",
+  "body_contains_completion_marker": true,
+  "body": {
+    "service": "api-gateway",
+    "status": "completed",
+    "seconds": 5,
+    "startedAt": "2026-12-26T13:58:10.959Z",
+    "completedAt": "2026-12-26T13:58:15.960Z",
+    "marker": "in-flight-request-completed"
+  }
+}

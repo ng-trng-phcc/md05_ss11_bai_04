@@ -1,0 +1,50 @@
+{
+  "html": {
+    "gzip_stream_valid": true,
+    "gzip_content_encoding_verified": true,
+    "vary_accept_encoding_verified": true,
+    "content_type": "text/html; charset=utf-8",
+    "baseline_sha256": "b0bbe59443e5d7fe1f8b7e517d8ebff58f2518ae6d2ab937e6fabc04d46f6105",
+    "decoded_gzip_sha256": "b0bbe59443e5d7fe1f8b7e517d8ebff58f2518ae6d2ab937e6fabc04d46f6105",
+    "identity_sha256": "b0bbe59443e5d7fe1f8b7e517d8ebff58f2518ae6d2ab937e6fabc04d46f6105",
+    "decoded_matches_baseline": true,
+    "identity_matches_baseline": true,
+    "identity_content_encoding_absent": true
+  },
+  "css": {
+    "gzip_stream_valid": true,
+    "gzip_content_encoding_verified": true,
+    "vary_accept_encoding_verified": true,
+    "content_type": "text/css; charset=utf-8",
+    "baseline_sha256": "be6190f052319a43882bb01f6393cfa9d1ffa5eae6785a54002aa3da41bca2f5",
+    "decoded_gzip_sha256": "be6190f052319a43882bb01f6393cfa9d1ffa5eae6785a54002aa3da41bca2f5",
+    "identity_sha256": "be6190f052319a43882bb01f6393cfa9d1ffa5eae6785a54002aa3da41bca2f5",
+    "decoded_matches_baseline": true,
+    "identity_matches_baseline": true,
+    "identity_content_encoding_absent": true
+  },
+  "javascript": {
+    "gzip_stream_valid": true,
+    "gzip_content_encoding_verified": true,
+    "vary_accept_encoding_verified": true,
+    "content_type": "text/javascript; charset=utf-8",
+    "baseline_sha256": "24261c43513865d500109ec4f3532d0f4e19c441e0676ced2676577c3b67b94c",
+    "decoded_gzip_sha256": "24261c43513865d500109ec4f3532d0f4e19c441e0676ced2676577c3b67b94c",
+    "identity_sha256": "24261c43513865d500109ec4f3532d0f4e19c441e0676ced2676577c3b67b94c",
+    "decoded_matches_baseline": true,
+    "identity_matches_baseline": true,
+    "identity_content_encoding_absent": true
+  },
+  "json": {
+    "gzip_stream_valid": true,
+    "gzip_content_encoding_verified": true,
+    "vary_accept_encoding_verified": true,
+    "content_type": "application/json; charset=utf-8",
+    "baseline_sha256": "df429bc30805adc1febb3cbc1155089f135a66198e8521e3063dbbef66fcef30",
+    "decoded_gzip_sha256": "df429bc30805adc1febb3cbc1155089f135a66198e8521e3063dbbef66fcef30",
+    "identity_sha256": "df429bc30805adc1febb3cbc1155089f135a66198e8521e3063dbbef66fcef30",
+    "decoded_matches_baseline": true,
+    "identity_matches_baseline": true,
+    "identity_content_encoding_absent": true
+  }
+}

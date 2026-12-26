@@ -1,0 +1,187 @@
+{
+  "phase": "before",
+  "container_id": "48807a2b4722be349ff0f84ac60ed44aa8d00e887fb5ee5c4b4221f40d230497",
+  "container_started_at": "2026-12-26T13:27:39.729471083Z",
+  "master": {
+    "pid": 1,
+    "ppid": 0,
+    "args": "nginx: master process nginx -g daemon off;",
+    "start_ticks": 791508
+  },
+  "master_pid": 1,
+  "master_start_ticks": 791508,
+  "worker_processes": [
+    {
+      "pid": 903,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974060
+    },
+    {
+      "pid": 904,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974060
+    },
+    {
+      "pid": 905,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974060
+    },
+    {
+      "pid": 906,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 907,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 908,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 909,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 910,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 911,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 912,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 913,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 914,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    }
+  ],
+  "worker_pids": [
+    903,
+    904,
+    905,
+    906,
+    907,
+    908,
+    909,
+    910,
+    911,
+    912,
+    913,
+    914
+  ],
+  "all_processes": [
+    {
+      "pid": 1,
+      "ppid": 0,
+      "args": "nginx: master process nginx -g daemon off;",
+      "start_ticks": 791508
+    },
+    {
+      "pid": 903,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974060
+    },
+    {
+      "pid": 904,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974060
+    },
+    {
+      "pid": 905,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974060
+    },
+    {
+      "pid": 906,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 907,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 908,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 909,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 910,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 911,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 912,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 913,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 914,
+      "ppid": 1,
+      "args": "nginx: worker process",
+      "start_ticks": 974061
+    },
+    {
+      "pid": 952,
+      "ppid": 0,
+      "args": "ps -eo pid,ppid,args",
+      "start_ticks": null
+    }
+  ]
+}

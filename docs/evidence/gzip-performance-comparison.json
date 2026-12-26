@@ -1,0 +1,30 @@
+{
+  "html": {
+    "original_bytes": 1189,
+    "gzip_bytes": 659,
+    "absolute_reduction_bytes": 530,
+    "reduction_percent": 44.575,
+    "compression_ratio_original_over_gzip": 1.804
+  },
+  "css": {
+    "original_bytes": 1442,
+    "gzip_bytes": 660,
+    "absolute_reduction_bytes": 782,
+    "reduction_percent": 54.23,
+    "compression_ratio_original_over_gzip": 2.185
+  },
+  "javascript": {
+    "original_bytes": 227100,
+    "gzip_bytes": 71282,
+    "absolute_reduction_bytes": 155818,
+    "reduction_percent": 68.612,
+    "compression_ratio_original_over_gzip": 3.186
+  },
+  "json": {
+    "original_bytes": 1395,
+    "gzip_bytes": 710,
+    "absolute_reduction_bytes": 685,
+    "reduction_percent": 49.104,
+    "compression_ratio_original_over_gzip": 1.965
+  }
+}
